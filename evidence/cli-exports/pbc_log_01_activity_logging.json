@@ -1,0 +1,1527 @@
+{
+  "diagnostic_settings": {
+    "value": [
+      {
+        "id": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/microsoft.insights/diagnosticSettings/soc2-activity-log-archive",
+        "location": "global",
+        "logs": [
+          {
+            "category": "Administrative",
+            "enabled": true
+          },
+          {
+            "category": "Security",
+            "enabled": true
+          },
+          {
+            "category": "ServiceHealth",
+            "enabled": false
+          },
+          {
+            "category": "Alert",
+            "enabled": false
+          },
+          {
+            "category": "Recommendation",
+            "enabled": false
+          },
+          {
+            "category": "Policy",
+            "enabled": true
+          },
+          {
+            "category": "Autoscale",
+            "enabled": false
+          },
+          {
+            "category": "ResourceHealth",
+            "enabled": false
+          }
+        ],
+        "name": "soc2-activity-log-archive",
+        "storageAccountId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912",
+        "type": "Microsoft.Insights/diagnosticSettings"
+      }
+    ]
+  },
+  "activity_log_sample": [
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/managementPolicies/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "ASQB2/4fAAAA4km/kDoPG95uer8xVJKNT2SqLiaapERfFBl6TCMrpz4V8ce+CUO1eQhLykL2y3Sv7gpM0Vo1abE7CZZcXrEcNa10OC7CnBzO2xY44+PdlfHIJTTrR9cksnjxrIbgyNVTquyuTpGeLD+XKApDGO2ZOYSsqB8hb0wHOBwFq3eF1S/9Wg87P1+Hz4dxiWBlgdsl3YeV6gADGNUwgRwPpl/T3Tq4+EneQjWPvvZ50jIR+v4g5b2HW9WWSfbb12jFbg5G0lK7NNKt3deTXZB63h5ILpAQKbt7sDVl0wEo5p7MWHe11H709xe5qbf+VYgYWp5ju+KyrUc9S8uhAR+0XDdspUu1IaBqCje6TbjewkZvh0q+sWe6FPgesf6exMayEh0s",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798533494",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798529140",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798529140",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "J7Fxernc1kWsIJ2OEcNWAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "5 3",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "b-HP6AtjdudekewfNBM4K40OIj4UYgTo26Trhn0DO3wBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "1 20",
+        "xms_sub_fct": "12 3",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:39:59.4219803Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "PUT",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default?api-version=2026-09-01&_1798529999504"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default/events/00000000-0000-0000-0000-000000000000/ticks/639341267994219803",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Put storage account management policies",
+        "value": "Microsoft.Storage/storageAccounts/managementPolicies/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/managementPolicies/write",
+        "statusCode": "OK"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts/managementPolicies",
+        "value": "Microsoft.Storage/storageAccounts/managementPolicies"
+      },
+      "status": {
+        "localizedValue": "Succeeded",
+        "value": "Succeeded"
+      },
+      "subStatus": {
+        "localizedValue": "OK (HTTP Status Code: 200)",
+        "value": "OK"
+      },
+      "submissionTimestamp": "2026-12-29T07:41:01Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/managementPolicies/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "ASQB2/4fAAAA4km/kDoPG95uer8xVJKNT2SqLiaapERfFBl6TCMrpz4V8ce+CUO1eQhLykL2y3Sv7gpM0Vo1abE7CZZcXrEcNa10OC7CnBzO2xY44+PdlfHIJTTrR9cksnjxrIbgyNVTquyuTpGeLD+XKApDGO2ZOYSsqB8hb0wHOBwFq3eF1S/9Wg87P1+Hz4dxiWBlgdsl3YeV6gADGNUwgRwPpl/T3Tq4+EneQjWPvvZ50jIR+v4g5b2HW9WWSfbb12jFbg5G0lK7NNKt3deTXZB63h5ILpAQKbt7sDVl0wEo5p7MWHe11H709xe5qbf+VYgYWp5ju+KyrUc9S8uhAR+0XDdspUu1IaBqCje6TbjewkZvh0q+sWe6FPgesf6exMayEh0s",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798533494",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798529140",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798529140",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "J7Fxernc1kWsIJ2OEcNWAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "5 3",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "b-HP6AtjdudekewfNBM4K40OIj4UYgTo26Trhn0DO3wBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "1 20",
+        "xms_sub_fct": "12 3",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "Begin request",
+        "value": "BeginRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:39:58.8282177Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "PUT",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default?api-version=2026-09-01&_1798529999504"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default/events/00000000-0000-0000-0000-000000000000/ticks/639341267988282177",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Put storage account management policies",
+        "value": "Microsoft.Storage/storageAccounts/managementPolicies/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/managementPolicies/write"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/managementPolicies/default",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts/managementPolicies",
+        "value": "Microsoft.Storage/storageAccounts/managementPolicies"
+      },
+      "status": {
+        "localizedValue": "Started",
+        "value": "Started"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:41:01Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:34:40.4277791Z",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest/events/00000000-0000-0000-0000-000000000000/ticks/639341264804277791",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Trigger Policy Insights Compliance Evaluation",
+        "value": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.PolicyInsights",
+        "value": "Microsoft.PolicyInsights"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.PolicyInsights/policyStates",
+        "value": "Microsoft.PolicyInsights/policyStates"
+      },
+      "status": {
+        "localizedValue": "Succeeded",
+        "value": "Succeeded"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:36:27Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:34:34.6420848Z",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest/events/00000000-0000-0000-0000-000000000000/ticks/639341264746420848",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Trigger Policy Insights Compliance Evaluation",
+        "value": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.PolicyInsights",
+        "value": "Microsoft.PolicyInsights"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.PolicyInsights/policyStates",
+        "value": "Microsoft.PolicyInsights/policyStates"
+      },
+      "status": {
+        "localizedValue": "Succeeded",
+        "value": "Succeeded"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:35:31Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:34:27.3288744Z",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest/events/00000000-0000-0000-0000-000000000000/ticks/639341264673288744",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Trigger Policy Insights Compliance Evaluation",
+        "value": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.PolicyInsights",
+        "value": "Microsoft.PolicyInsights"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.PolicyInsights/policyStates",
+        "value": "Microsoft.PolicyInsights/policyStates"
+      },
+      "status": {
+        "localizedValue": "Succeeded",
+        "value": "Succeeded"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:36:03Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:27:14.6736358Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "POST",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest/triggerEvaluation?api-version=2019-10-01"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest/events/00000000-0000-0000-0000-000000000000/ticks/639341260346736358",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Trigger Policy Insights Compliance Evaluation",
+        "value": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action",
+        "statusCode": "Accepted"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.PolicyInsights",
+        "value": "Microsoft.PolicyInsights"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.PolicyInsights/policyStates",
+        "value": "Microsoft.PolicyInsights/policyStates"
+      },
+      "status": {
+        "localizedValue": "Accepted",
+        "value": "Accepted"
+      },
+      "subStatus": {
+        "localizedValue": "Accepted (HTTP Status Code: 202)",
+        "value": "Accepted"
+      },
+      "submissionTimestamp": "2026-12-29T07:29:00Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "Begin request",
+        "value": "BeginRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:27:14.0955036Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "POST",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest/triggerEvaluation?api-version=2019-10-01"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest/events/00000000-0000-0000-0000-000000000000/ticks/639341260340955036",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Trigger Policy Insights Compliance Evaluation",
+        "value": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.PolicyInsights/policyStates/triggerEvaluation/action"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/latest",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.PolicyInsights",
+        "value": "Microsoft.PolicyInsights"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.PolicyInsights/policyStates",
+        "value": "Microsoft.PolicyInsights/policyStates"
+      },
+      "status": {
+        "localizedValue": "Started",
+        "value": "Started"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:29:00Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:27:13.1814899Z",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/events/00000000-0000-0000-0000-000000000000/ticks/639341260331814899",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Create/Update Storage Account",
+        "value": "Microsoft.Storage/storageAccounts/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/write"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts",
+        "value": "Microsoft.Storage/storageAccounts"
+      },
+      "status": {
+        "localizedValue": "Succeeded",
+        "value": "Succeeded"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:28:52Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:26:53.2057604Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "PUT",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912?api-version=2026-09-01"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/events/00000000-0000-0000-0000-000000000000/ticks/639341260132057604",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Create/Update Storage Account",
+        "value": "Microsoft.Storage/storageAccounts/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/write",
+        "statusCode": "Accepted"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts",
+        "value": "Microsoft.Storage/storageAccounts"
+      },
+      "status": {
+        "localizedValue": "Accepted",
+        "value": "Accepted"
+      },
+      "subStatus": {
+        "localizedValue": "Accepted (HTTP Status Code: 202)",
+        "value": "Accepted"
+      },
+      "submissionTimestamp": "2026-12-29T07:27:34Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "Begin request",
+        "value": "BeginRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:26:49.861955Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "PUT",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912?api-version=2026-09-01"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912/events/00000000-0000-0000-0000-000000000000/ticks/639341260098619550",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Create/Update Storage Account",
+        "value": "Microsoft.Storage/storageAccounts/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/write",
+        "requestbody": "{\"sku\":{\"name\":\"Standard_LRS\"},\"kind\":\"StorageV2\",\"location\":\"austriaeast\",\"properties\":{\"encryption\":{\"keySource\":\"Microsoft.Storage\",\"services\":{\"blob\":{}}},\"supportsHttpsTrafficOnly\":true,\"allowBlobPublicAccess\":false,\"minimumTlsVersion\":\"TLS1_2\"}}"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2auditlogs2912",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts",
+        "value": "Microsoft.Storage/storageAccounts"
+      },
+      "status": {
+        "localizedValue": "Started",
+        "value": "Started"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:27:34Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/blobServices/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:26:46.180733Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "PUT",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default?api-version=2026-09-01"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default/events/00000000-0000-0000-0000-000000000000/ticks/639341260061807330",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Put blob service properties",
+        "value": "Microsoft.Storage/storageAccounts/blobServices/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/blobServices/write",
+        "statusCode": "OK"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts/blobServices",
+        "value": "Microsoft.Storage/storageAccounts/blobServices"
+      },
+      "status": {
+        "localizedValue": "Succeeded",
+        "value": "Succeeded"
+      },
+      "subStatus": {
+        "localizedValue": "OK (HTTP Status Code: 200)",
+        "value": "OK"
+      },
+      "submissionTimestamp": "2026-12-29T07:27:38Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/blobServices/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "Begin request",
+        "value": "BeginRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:26:44.8681982Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "PUT",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default?api-version=2026-09-01"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default/events/00000000-0000-0000-0000-000000000000/ticks/639341260048681982",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Put blob service properties",
+        "value": "Microsoft.Storage/storageAccounts/blobServices/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/blobServices/write",
+        "requestbody": "{\"properties\":{\"staticWebsite\":{\"enabled\":false},\"cors\":{\"corsRules\":[]},\"deleteRetentionPolicy\":{\"enabled\":true,\"days\":7},\"isVersioningEnabled\":true}}"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts/blobServices",
+        "value": "Microsoft.Storage/storageAccounts/blobServices"
+      },
+      "status": {
+        "localizedValue": "Started",
+        "value": "Started"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:27:38Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:24:00.9473652Z",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/events/00000000-0000-0000-0000-000000000000/ticks/639341258409473652",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Create/Update Storage Account",
+        "value": "Microsoft.Storage/storageAccounts/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/write"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts",
+        "value": "Microsoft.Storage/storageAccounts"
+      },
+      "status": {
+        "localizedValue": "Succeeded",
+        "value": "Succeeded"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:26:26Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "End request",
+        "value": "EndRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:23:40.7973487Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "PUT",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912?api-version=2026-09-01"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/events/00000000-0000-0000-0000-000000000000/ticks/639341258207973487",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Create/Update Storage Account",
+        "value": "Microsoft.Storage/storageAccounts/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/write",
+        "statusCode": "Accepted"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts",
+        "value": "Microsoft.Storage/storageAccounts"
+      },
+      "status": {
+        "localizedValue": "Accepted",
+        "value": "Accepted"
+      },
+      "subStatus": {
+        "localizedValue": "Accepted (HTTP Status Code: 202)",
+        "value": "Accepted"
+      },
+      "submissionTimestamp": "2026-12-29T07:24:32Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "authorization": {
+        "action": "Microsoft.Storage/storageAccounts/write",
+        "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912"
+      },
+      "caller": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+      "category": {
+        "localizedValue": "Administrative",
+        "value": "Administrative"
+      },
+      "claims": {
+        "acrs": "p1",
+        "aio": "AdQAK/8fAAAAwrpQqc71/QfFwYGpnyGnmhwkc34/gifj2NSGlnJDaSKha/lI76p7bA1mllZWv+ne8EBbnqSwc23duKCx17CY7w/t30dhwIWRSF918cG5GSiojByk1Ic/VLK7SRQ95im1sxKh1QLpWlSUJiTJ9eWk+HlK305bUHvVrQoSfhUSsTPV60a7KIHSyqg82FNVlRwewigF6zDMabnRS/B4NFUZ7BlTbVtxRiXCh+wDUV3SteWkPRmGCmRMH1qwh0auzFai4Phk3T8L/LmLkim8cKrSRw==",
+        "altsecid": "1:live.com:000300003487765C",
+        "appid": "00000000-0000-0000-0000-000000000000",
+        "appidacr": "0",
+        "aud": "https://management.core.windows.net/",
+        "exp": "1798532333",
+        "groups": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/claims/authnclassreference": "1",
+        "http://schemas.microsoft.com/claims/authnmethodsreferences": "pwd,mfa",
+        "http://schemas.microsoft.com/identity/claims/identityprovider": "live.com",
+        "http://schemas.microsoft.com/identity/claims/objectidentifier": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.microsoft.com/identity/claims/scope": "user_impersonation",
+        "http://schemas.microsoft.com/identity/claims/tenantid": "00000000-0000-0000-0000-000000000000",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname": "Aditya",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name": "live.com#adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier": "CQTT1Vtvj1X-dUANcEAuxqQwKxLh5o92TfJqyBbwYgE",
+        "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname": "Kuniyal",
+        "iat": "1798528343",
+        "idtyp": "user",
+        "ipaddr": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "iss": "https://sts.windows.net/00000000-0000-0000-0000-000000000000/",
+        "name": "Aditya Kuniyal",
+        "nbf": "1798528343",
+        "puid": "100320067A7DEEC5",
+        "rh": "1.Ab4ADWpgk9ymk0KSzBkt4IpJFUZIf3kAutdPukPawfj2MBMAAIO-AA.",
+        "sid": "00000000-0000-0000-0000-000000000000",
+        "uti": "eKvEmRe0bkuD7pTzKawvAg",
+        "ver": "1.0",
+        "wids": "00000000-0000-0000-0000-000000000000,00000000-0000-0000-0000-000000000000",
+        "xms_act_fct": "3 5",
+        "xms_aud_guid": "00000000-0000-0000-0000-000000000000",
+        "xms_edov": "true",
+        "xms_ftd": "QYoPP5n356YAxicMaC7PSQCLfrIYnenuJeeYXf0dyKMBYXNpYXNvdXRoZWFzdC1kc21z",
+        "xms_idrel": "20 1",
+        "xms_sub_fct": "3 6",
+        "xms_tcdt": "1797580210"
+      },
+      "correlationId": "00000000-0000-0000-0000-000000000000",
+      "description": "",
+      "eventDataId": "00000000-0000-0000-0000-000000000000",
+      "eventName": {
+        "localizedValue": "Begin request",
+        "value": "BeginRequest"
+      },
+      "eventTimestamp": "2026-12-29T07:23:37.2816576Z",
+      "httpRequest": {
+        "clientIpAddress": "2401:4900:8854:4ffa:359b:ffae:a572:1f07",
+        "clientRequestId": "00000000-0000-0000-0000-000000000000",
+        "method": "PUT",
+        "uri": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912?api-version=2026-09-01"
+      },
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/events/00000000-0000-0000-0000-000000000000/ticks/639341258172816576",
+      "level": "Informational",
+      "operationId": "00000000-0000-0000-0000-000000000000",
+      "operationName": {
+        "localizedValue": "Create/Update Storage Account",
+        "value": "Microsoft.Storage/storageAccounts/write"
+      },
+      "properties": {
+        "entity": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912",
+        "eventCategory": "Administrative",
+        "hierarchy": "00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000000",
+        "message": "Microsoft.Storage/storageAccounts/write",
+        "requestbody": "{\"sku\":{\"name\":\"Standard_LRS\"},\"kind\":\"StorageV2\",\"location\":\"austriaeast\",\"properties\":{\"encryption\":{\"keySource\":\"Microsoft.Storage\",\"services\":{\"blob\":{}}},\"supportsHttpsTrafficOnly\":true,\"allowBlobPublicAccess\":false,\"minimumTlsVersion\":\"TLS1_2\",\"allowSharedKeyAccess\":false}}"
+      },
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceGroupName": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912",
+      "resourceProviderName": {
+        "localizedValue": "Microsoft.Storage",
+        "value": "Microsoft.Storage"
+      },
+      "resourceType": {
+        "localizedValue": "Microsoft.Storage/storageAccounts",
+        "value": "Microsoft.Storage/storageAccounts"
+      },
+      "status": {
+        "localizedValue": "Started",
+        "value": "Started"
+      },
+      "subStatus": {
+        "localizedValue": "",
+        "value": ""
+      },
+      "submissionTimestamp": "2026-12-29T07:24:32Z",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "tenantId": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

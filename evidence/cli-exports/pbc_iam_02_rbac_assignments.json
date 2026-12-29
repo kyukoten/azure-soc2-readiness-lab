@@ -1,0 +1,53 @@
+{
+  "rbac_subscription_owners": [
+    {
+      "createdBy": "",
+      "createdOn": "2026-12-18T07:51:13.599436+00:00",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/roleAssignments/00000000-0000-0000-0000-000000000000",
+      "name": "00000000-0000-0000-0000-000000000000",
+      "principalId": "00000000-0000-0000-0000-000000000000",
+      "principalName": "adityakuniyal822_gmail.com#EXT#@adityakuniyal822gmail.onmicrosoft.com",
+      "principalType": "User",
+      "roleDefinitionId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/roleDefinitions/00000000-0000-0000-0000-000000000000",
+      "roleDefinitionName": "Owner",
+      "scope": "/subscriptions/00000000-0000-0000-0000-000000000000",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "updatedBy": "",
+      "updatedOn": "2026-12-18T07:51:13.599436+00:00"
+    }
+  ],
+  "rbac_resource_group": [
+    {
+      "createdBy": "00000000-0000-0000-0000-000000000000",
+      "createdOn": "2026-12-28T21:09:23.423875+00:00",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Authorization/roleAssignments/00000000-0000-0000-0000-000000000000",
+      "name": "00000000-0000-0000-0000-000000000000",
+      "principalId": "00000000-0000-0000-0000-000000000000",
+      "principalName": "SOC2-ReadOnly-Auditors",
+      "principalType": "Group",
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "roleDefinitionId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/roleDefinitions/00000000-0000-0000-0000-000000000000",
+      "roleDefinitionName": "Reader",
+      "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "updatedBy": "00000000-0000-0000-0000-000000000000",
+      "updatedOn": "2026-12-28T21:09:23.423875+00:00"
+    },
+    {
+      "createdBy": "00000000-0000-0000-0000-000000000000",
+      "createdOn": "2026-12-28T21:09:33.971675+00:00",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Authorization/roleAssignments/00000000-0000-0000-0000-000000000000",
+      "name": "00000000-0000-0000-0000-000000000000",
+      "principalId": "00000000-0000-0000-0000-000000000000",
+      "principalName": "SOC2-Developers",
+      "principalType": "Group",
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "roleDefinitionId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Authorization/roleDefinitions/00000000-0000-0000-0000-000000000000",
+      "roleDefinitionName": "Storage Blob Data Reader",
+      "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab",
+      "type": "Microsoft.Authorization/roleAssignments",
+      "updatedBy": "00000000-0000-0000-0000-000000000000",
+      "updatedOn": "2026-12-28T21:09:33.971675+00:00"
+    }
+  ]
+}

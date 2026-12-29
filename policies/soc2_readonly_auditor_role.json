@@ -1,0 +1,22 @@
+{
+  "Name": "SOC2-ReadOnly-Evidence-Auditor",
+  "IsCustom": true,
+  "Description": "Least-privilege read-only role for SOC 2 IT auditors to inspect RBAC, Storage configuration, Activity Logs, and Azure Policy without data-plane blob read or key-listing privileges.",
+  "Actions": [
+    "Microsoft.Authorization/*/read",
+    "Microsoft.Insights/eventtypes/values/read",
+    "Microsoft.Insights/diagnosticSettings/read",
+    "Microsoft.PolicyInsights/*/read",
+    "Microsoft.Resources/subscriptions/resourceGroups/read",
+    "Microsoft.Storage/storageAccounts/read",
+    "Microsoft.Storage/storageAccounts/blobServices/read"
+  ],
+  "NotActions": [
+    "Microsoft.Storage/storageAccounts/listKeys/action"
+  ],
+  "DataActions": [],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab"
+  ]
+}

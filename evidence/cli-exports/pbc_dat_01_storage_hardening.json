@@ -1,0 +1,138 @@
+{
+  "storage_account": {
+    "accessTier": "Hot",
+    "accountMigrationInProgress": null,
+    "allowBlobPublicAccess": false,
+    "allowCrossTenantDelegationSas": false,
+    "allowCrossTenantReplication": false,
+    "allowSharedKeyAccess": false,
+    "allowSharedKeyAccessForServices": null,
+    "allowedCopyScope": null,
+    "azureFilesIdentityBasedAuthentication": null,
+    "blobRestoreStatus": null,
+    "creationTime": "2026-12-29T07:23:38.064737+00:00",
+    "customDomain": null,
+    "dataCollaborationPolicyProperties": null,
+    "defaultToOAuthAuthentication": null,
+    "dnsEndpointType": null,
+    "dualStackEndpointPreference": null,
+    "enableExtendedGroups": null,
+    "enableHttpsTrafficOnly": true,
+    "enableNfsV3": null,
+    "encryption": {
+      "encryptionIdentity": null,
+      "keySource": "Microsoft.Storage",
+      "keyVaultProperties": null,
+      "requireInfrastructureEncryption": null,
+      "services": {
+        "blob": {
+          "enabled": true,
+          "keyType": "Account",
+          "lastEnabledTime": "2026-12-29T07:23:38.165898+00:00"
+        },
+        "file": {
+          "enabled": true,
+          "keyType": "Account",
+          "lastEnabledTime": "2026-12-29T07:23:38.165898+00:00"
+        },
+        "queue": null,
+        "table": null
+      }
+    },
+    "extendedLocation": null,
+    "failoverInProgress": null,
+    "geoPriorityReplicationStatus": null,
+    "geoReplicationStats": null,
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912",
+    "identity": null,
+    "immutableStorageWithVersioning": null,
+    "isHnsEnabled": null,
+    "isLocalUserEnabled": null,
+    "isSftpEnabled": null,
+    "isSkuConversionBlocked": null,
+    "keyCreationTime": {
+      "key1": "2026-12-29T07:23:38.156324+00:00",
+      "key2": "2026-12-29T07:23:38.156324+00:00"
+    },
+    "keyPolicy": null,
+    "kind": "StorageV2",
+    "largeFileSharesState": null,
+    "lastGeoFailoverTime": null,
+    "location": "austriaeast",
+    "minimumTlsVersion": "TLS1_2",
+    "name": "stsoc2appdata2912",
+    "networkRuleSet": {
+      "bypass": "None",
+      "defaultAction": "Allow",
+      "ipRules": [],
+      "ipv6Rules": [],
+      "resourceAccessRules": null,
+      "virtualNetworkRules": []
+    },
+    "placement": null,
+    "primaryEndpoints": {
+      "blob": "https://stsoc2appdata2912.blob.core.windows.net/",
+      "dfs": "https://stsoc2appdata2912.dfs.core.windows.net/",
+      "file": "https://stsoc2appdata2912.file.core.windows.net/",
+      "internetEndpoints": null,
+      "ipv6Endpoints": null,
+      "microsoftEndpoints": null,
+      "queue": "https://stsoc2appdata2912.queue.core.windows.net/",
+      "table": "https://stsoc2appdata2912.table.core.windows.net/",
+      "web": "https://stsoc2appdata2912.z49.web.core.windows.net/"
+    },
+    "primaryLocation": "austriaeast",
+    "privateEndpointConnections": [],
+    "provisioningState": "Succeeded",
+    "publicNetworkAccess": null,
+    "resourceGroup": "rg-soc2-readiness-lab",
+    "routingPreference": null,
+    "sasPolicy": null,
+    "secondaryEndpoints": null,
+    "secondaryLocation": null,
+    "sku": {
+      "name": "Standard_LRS",
+      "tier": "Standard"
+    },
+    "statusOfPrimary": "available",
+    "statusOfSecondary": null,
+    "storageAccountSkuConversionStatus": null,
+    "systemData": null,
+    "tags": {},
+    "turboTier": null,
+    "type": "Microsoft.Storage/storageAccounts",
+    "zones": null
+  },
+  "blob_service_properties": {
+    "automaticSnapshotPolicyEnabled": null,
+    "changeFeed": null,
+    "containerDeleteRetentionPolicy": null,
+    "cors": {
+      "corsRules": []
+    },
+    "defaultServiceVersion": null,
+    "deleteRetentionPolicy": {
+      "allowPermanentDelete": false,
+      "days": 7,
+      "enabled": true
+    },
+    "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Storage/storageAccounts/stsoc2appdata2912/blobServices/default",
+    "isVersioningEnabled": true,
+    "lastAccessTimeTrackingPolicy": null,
+    "name": "default",
+    "resourceGroup": "rg-soc2-readiness-lab",
+    "restorePolicy": null,
+    "sku": {
+      "name": "Standard_LRS",
+      "tier": "Standard"
+    },
+    "staticWebsite": {
+      "defaultIndexDocumentPath": null,
+      "enabled": false,
+      "errorDocument404Path": null,
+      "indexDocument": null
+    },
+    "systemData": null,
+    "type": "Microsoft.Storage/storageAccounts/blobServices"
+  }
+}

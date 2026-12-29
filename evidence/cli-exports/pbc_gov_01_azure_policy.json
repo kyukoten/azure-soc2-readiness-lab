@@ -1,0 +1,110 @@
+{
+  "policy_assignments": [
+    {
+      "definitionVersion": "2.*.*",
+      "displayName": "Secure transfer to storage accounts should be enabled",
+      "enforcementMode": "Default",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.Authorization/policyAssignments/soc2-enforce-https-storage",
+      "instanceId": "00000000-0000-0000-0000-000000000000",
+      "metadata": {
+        "createdBy": "00000000-0000-0000-0000-000000000000",
+        "createdOn": "2026-12-28T21:09:47.4014052Z",
+        "updatedBy": null,
+        "updatedOn": null
+      },
+      "name": "soc2-enforce-https-storage",
+      "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/00000000-0000-0000-0000-000000000000",
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab",
+      "systemData": {
+        "createdAt": "2026-12-28T21:09:47.1703527Z",
+        "createdBy": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "createdByType": "User",
+        "lastModifiedAt": "2026-12-28T21:09:47.1703527Z",
+        "lastModifiedBy": "adityakuniyal822@contoso-redacted.onmicrosoft.com",
+        "lastModifiedByType": "User"
+      },
+      "type": "Microsoft.Authorization/policyAssignments"
+    }
+  ],
+  "policy_states": [
+    {
+      "complianceReasonCode": "",
+      "complianceState": "Compliant",
+      "components": null,
+      "effectiveParameters": "",
+      "isCompliant": true,
+      "managementGroupIds": "00000000-0000-0000-0000-000000000000",
+      "odataContext": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/$metadata#latest/$entity",
+      "odataId": null,
+      "policyAssignmentId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/microsoft.authorization/policyassignments/soc2-enforce-https-storage",
+      "policyAssignmentName": "soc2-enforce-https-storage",
+      "policyAssignmentOwner": "tbd",
+      "policyAssignmentParameters": "",
+      "policyAssignmentScope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab",
+      "policyAssignmentVersion": "",
+      "policyDefinitionAction": "audit",
+      "policyDefinitionCategory": "tbd",
+      "policyDefinitionGroupNames": [
+        ""
+      ],
+      "policyDefinitionId": "/providers/microsoft.authorization/policydefinitions/00000000-0000-0000-0000-000000000000",
+      "policyDefinitionName": "00000000-0000-0000-0000-000000000000",
+      "policyDefinitionReferenceId": "",
+      "policyDefinitionVersion": "2.0.0",
+      "policyEvaluationDetails": null,
+      "policySetDefinitionCategory": "",
+      "policySetDefinitionId": "",
+      "policySetDefinitionName": "",
+      "policySetDefinitionOwner": "",
+      "policySetDefinitionParameters": "",
+      "policySetDefinitionVersion": "",
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/microsoft.storage/storageaccounts/stsoc2auditlogs2912",
+      "resourceLocation": "austriaeast",
+      "resourceTags": "tbd",
+      "resourceType": "Microsoft.Storage/storageAccounts",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "timestamp": "2026-12-29T07:46:29.773905+00:00"
+    },
+    {
+      "complianceReasonCode": "",
+      "complianceState": "Compliant",
+      "components": null,
+      "effectiveParameters": "",
+      "isCompliant": true,
+      "managementGroupIds": "00000000-0000-0000-0000-000000000000",
+      "odataContext": "https://management.azure.com/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab/providers/Microsoft.PolicyInsights/policyStates/$metadata#latest/$entity",
+      "odataId": null,
+      "policyAssignmentId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/microsoft.authorization/policyassignments/soc2-enforce-https-storage",
+      "policyAssignmentName": "soc2-enforce-https-storage",
+      "policyAssignmentOwner": "tbd",
+      "policyAssignmentParameters": "",
+      "policyAssignmentScope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-soc2-readiness-lab",
+      "policyAssignmentVersion": "",
+      "policyDefinitionAction": "audit",
+      "policyDefinitionCategory": "tbd",
+      "policyDefinitionGroupNames": [
+        ""
+      ],
+      "policyDefinitionId": "/providers/microsoft.authorization/policydefinitions/00000000-0000-0000-0000-000000000000",
+      "policyDefinitionName": "00000000-0000-0000-0000-000000000000",
+      "policyDefinitionReferenceId": "",
+      "policyDefinitionVersion": "2.0.0",
+      "policyEvaluationDetails": null,
+      "policySetDefinitionCategory": "",
+      "policySetDefinitionId": "",
+      "policySetDefinitionName": "",
+      "policySetDefinitionOwner": "",
+      "policySetDefinitionParameters": "",
+      "policySetDefinitionVersion": "",
+      "resourceGroup": "rg-soc2-readiness-lab",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-soc2-readiness-lab/providers/microsoft.storage/storageaccounts/stsoc2appdata2912",
+      "resourceLocation": "austriaeast",
+      "resourceTags": "tbd",
+      "resourceType": "Microsoft.Storage/storageAccounts",
+      "subscriptionId": "00000000-0000-0000-0000-000000000000",
+      "timestamp": "2026-12-29T07:26:39.826245+00:00"
+    }
+  ]
+}

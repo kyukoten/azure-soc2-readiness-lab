@@ -1,0 +1,52 @@
+{
+  "collected_at_utc": "2026-12-29T08:50:08Z",
+  "resource_group": "rg-soc2-readiness-lab",
+  "storage_account_name": "stsoc2appdata2912",
+  "controls": [
+    {
+      "pbc_ref": "PBC-IAM-01",
+      "tsc_criteria": "CC6.1",
+      "control_name": "Entra ID MFA Enforcement & Legacy Auth Blocking",
+      "status": "MANUAL_REVIEW",
+      "finding": "Graph API Policy.Read.All unavailable for current account; verify via Entra ID Portal screenshot.",
+      "evidence_file": "pbc_iam_01_security_defaults.json",
+      "sha256_ipe_hash": "6f83b3040bf7b3bf1b1e1550896620a1f0924f9f97429c27c5b8317b56ec12a4"
+    },
+    {
+      "pbc_ref": "PBC-IAM-02",
+      "tsc_criteria": "CC6.1 / CC6.2 / CC6.3",
+      "control_name": "Least-Privilege Azure RBAC & Group-Based Access",
+      "status": "PASS",
+      "finding": "Least privilege verified: 1 Subscription Owner(s), 2 group-based RG role assignment(s) including Reader.",
+      "evidence_file": "pbc_iam_02_rbac_assignments.json",
+      "sha256_ipe_hash": "e3d3582a273d21f7b9cbd018b4000fb1e7bf06ffe39b29aeb57b2bffdc7321f5"
+    },
+    {
+      "pbc_ref": "PBC-DAT-01",
+      "tsc_criteria": "CC6.1 / CC6.6",
+      "control_name": "Azure Storage Encryption, TLS 1.2 & Public-Access Block",
+      "status": "PASS",
+      "finding": "Storage hardened: public access blocked, HTTPS + TLS 1.2 enforced, AES-256 encryption, Shared Key disabled, and blob soft-delete enabled.",
+      "evidence_file": "pbc_dat_01_storage_hardening.json",
+      "sha256_ipe_hash": "c73e07717b4db7d1c71736d1dcd25c2589c2e89ca22162f12a7b95c106afde3f"
+    },
+    {
+      "pbc_ref": "PBC-LOG-01",
+      "tsc_criteria": "CC7.2 / CC7.3",
+      "control_name": "Control-Plane Activity Logging & Long-Term Retention",
+      "status": "PASS",
+      "finding": "Subscription Activity Log diagnostic export active for Administrative, Security, and Policy categories to dedicated archive storage (supports 365-day SOC 2 Type II retention).",
+      "evidence_file": "pbc_log_01_activity_logging.json",
+      "sha256_ipe_hash": "8f4758dc33d8e9bcded3a5e2721bfa0a6b8d1996080b3f56f5f34fca0ade7a59"
+    },
+    {
+      "pbc_ref": "PBC-GOV-01",
+      "tsc_criteria": "CC6.1 / CC8.1",
+      "control_name": "Automated Cloud Governance Guardrails (Azure Policy)",
+      "status": "PASS",
+      "finding": "1 Azure Policy guardrail(s) assigned with 0 non-compliant resource evaluations.",
+      "evidence_file": "pbc_gov_01_azure_policy.json",
+      "sha256_ipe_hash": "6fe377b86351e78316e8f5aeea3e2aa2996ed74940b2729a00113511050949da"
+    }
+  ]
+}
